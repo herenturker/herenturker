@@ -43,7 +43,6 @@ I work with and keep developing myself in these:
 ![Kernel](https://img.shields.io/badge/Kernel_Development-000000?style=for-the-badge&logo=linux&logoColor=white)
 ![Driver](https://img.shields.io/badge/Driver_Development-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-D70A53?style=for-the-badge&logo=debian&logoColor=white)
-![VSCode](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 
 ## Contact
 
